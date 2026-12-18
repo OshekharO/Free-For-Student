@@ -11,6 +11,7 @@
 - [Free Domains](#free-domains)
 - [Random Address Generators](#random-address-generators)
 - [Online Learning Platforms](#online-learning-platforms)
+- [AI Tools](#ai-tools)
 - [Productivity Tools](#productivity-tools)
 - [Design Tools](#design-tools)
 - [Cloud Storage](#cloud-storage)
@@ -104,6 +105,13 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Stanford Online](https://online.stanford.edu/free-courses) - Free online courses from Stanford
   * [edX](https://www.edx.org) - Free courses from top institutions
   * [Khan Academy](https://www.khanacademy.org) - Completely free courses
+  * [Washington Post](https://www.washingtonpost.com/) - Free student access with a qualifying academic email (US only)
+
+### AI Tools
+---
+  * [GitHub Copilot](https://github.com/pricing) - Free Copilot Pro for students (verify with GitHub)
+  * [SAS Viya Workbench for Learners](https://www.sas.com/en_us/software/viya-workbench.html) - Free AI and programming workbench for learners
+  * [Google AI (Gemini) for Students](https://ai.google/) - Free 12 months of Google AI Pro/Plus for eligible students (redeem by Dec 31, 2026 — expires soon; card required; then renews at $19.99/mo US or ~$4.99/mo elsewhere)
 
 ### Productivity Tools
 ---
@@ -114,12 +122,18 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Miro Education](https://miro.com/education/) - Free Education plan with unlimited boards (No credit card required)
   * [Lucidchart Education](https://www.lucidchart.com/pages/use-case/education) - Free Educational account with unlimited diagrams (No credit card required)
   * [Open Doc Tools](https://opendoctools.com/) - Free PDF and document tools for students (merge, compress, convert, sign, OCR), no account needed
+  * [1Password](https://1password.com) - Free for 1 year for students (verify via GitHub Student Pack)
 
 ### Design Tools
 ---
   * [Canva](https://www.canva.com/education/students/) - Free Pro account for students
   * [Figma](https://www.figma.com/education/) - Free for students and educators
   * [Onshape Education](https://www.onshape.com/en/education/) - Free full-featured 3D CAD for students & educators (No credit card required)
+  * [Adobe Substance 3D](https://www.adobe.com/products/substance3d/education.html) - Free education license for higher-ed students (Substance 3D apps)
+  * [UXPin](https://www.uxpin.com/education/) - Free education plan for verified students (unlimited prototypes)
+  * [Vectorworks Education](https://www.vectorworks.net/en-US/education) - Free Vectorworks Design Suite for students
+  * [Whimsical](https://whimsical.com/education) - Free education plan (Pro-style whiteboarding & diagrams)
+  * [Framer](https://www.framer.com) - Free student tier (no institutional gatekeeping)
 
 ### Cloud Storage
 ---
@@ -137,6 +151,11 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Codecademy](https://www.codecademy.com/) - Some free coding courses
   * [LeetCode](https://leetcode.com/) - Coding practice problems
   * [DSA Tracker](https://dsatracker.tech) - Free DSA interview prep and practice platform with an in-browser code runner (no sign-up required)
+  * [VS Code for Education](https://code.visualstudio.com) - Free online VS Code learning environment for students
+  * [Travis CI](https://travis-ci.com) - Free private builds for students (CI/CD)
+  * [Termius](https://termius.com) - Free Pro/Team features while you are a student (SSH client)
+  * [Zyte](https://www.zyte.com) - Free Forever Scrapy Cloud unit (unlimited team members, projects, requests)
+  * [AlgoExpert](https://algoexpert.io) - Free access to 20 coding interview questions (plus 10% off other products)
 
 ### Alternatives
 ---
