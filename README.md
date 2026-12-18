@@ -42,6 +42,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Azure for Students](https://azure.microsoft.com/en-us/free/students/) - Free $100 credit + 12 months free services (No credit card required)
   * [AWS Educate](https://aws.amazon.com/education/awseducate/) - Free cloud training, labs & AWS credits (No credit card required)
   * [Microsoft 365 Education](https://www.microsoft.com/en-us/education/products/office) - Free Word, Excel, PowerPoint, Teams while student (No credit card required)
+  * [Kilobat Pro](https://kilobat.app/students) - One year free for eligible students (two Macs), renewable while studying; no payment details or account required (macOS network monitoring app)
 
 ### Cheat Sheets
 ---
@@ -74,6 +75,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Cloudflare Pages](https://pages.cloudflare.com)
   * [Github Pages](https://pages.github.com) - Free Static Site Hosting
   * [Render](https://render.com)
+  * [Liite](https://liite.co) - Free page or small site built from blocks at liite.co/yourname, plus short links and QR codes
 
 ### Free Domains
 ---
@@ -111,6 +113,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Asana](https://asana.com/education) - Free for students and educators
   * [Miro Education](https://miro.com/education/) - Free Education plan with unlimited boards (No credit card required)
   * [Lucidchart Education](https://www.lucidchart.com/pages/use-case/education) - Free Educational account with unlimited diagrams (No credit card required)
+  * [Open Doc Tools](https://opendoctools.com/) - Free PDF and document tools for students (merge, compress, convert, sign, OCR), no account needed
 
 ### Design Tools
 ---
@@ -133,6 +136,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [codewars](https://www.codewars.com/) - Improve your skills by training with others
   * [Codecademy](https://www.codecademy.com/) - Some free coding courses
   * [LeetCode](https://leetcode.com/) - Coding practice problems
+  * [DSA Tracker](https://dsatracker.tech) - Free DSA interview prep and practice platform with an in-browser code runner (no sign-up required)
 
 ### Alternatives
 ---
