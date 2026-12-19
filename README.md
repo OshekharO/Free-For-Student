@@ -112,6 +112,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [GitHub Copilot](https://github.com/pricing) - Free Copilot Pro for students (verify with GitHub)
   * [SAS Viya Workbench for Learners](https://www.sas.com/en_us/software/viya-workbench.html) - Free AI and programming workbench for learners
   * [Google AI (Gemini) for Students](https://ai.google/) - Free 12 months of Google AI Pro/Plus for eligible students (redeem by Dec 31, 2026 — expires soon; card required; then renews at $19.99/mo US or ~$4.99/mo elsewhere)
+  * [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free open-source clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP server (https://healthvietnam.com/mcp, 5 read-only tools) across 15 languages (CC BY 4.0, educational use)
 
 ### Productivity Tools
 ---
