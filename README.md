@@ -135,6 +135,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Vectorworks Education](https://www.vectorworks.net/en-US/education) - Free Vectorworks Design Suite for students
   * [Whimsical](https://whimsical.com/education) - Free education plan (Pro-style whiteboarding & diagrams)
   * [Framer](https://www.framer.com) - Free student tier (no institutional gatekeeping)
+  * [DrawMini](https://drawmini.com) - Free browser Paint 11 for people without Windows, no account needed
 
 ### Cloud Storage
 ---
