@@ -124,6 +124,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [Lucidchart Education](https://www.lucidchart.com/pages/use-case/education) - Free Educational account with unlimited diagrams (No credit card required)
   * [Open Doc Tools](https://opendoctools.com/) - Free PDF and document tools for students (merge, compress, convert, sign, OCR), no account needed
   * [1Password](https://1password.com) - Free for 1 year for students (verify via GitHub Student Pack)
+  * [b59.link](https://b59.link/wl-student-b59) - Free URL shortener, QR code generator, UTM/campaign link builder, and lightweight page-view tracker (No credit card required)
 
 ### Design Tools
 ---
