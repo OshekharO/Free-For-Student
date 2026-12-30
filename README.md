@@ -90,7 +90,7 @@ To add a resource or contribute, please click [here](https://github.com/Oshekhar
   * [cluster.ws](https://cluster.ws) - For IT enthusiasts who need a temporary domain
   * [EU.org](https://nic.eu.org) - Free subdomain of EU.org
   * [Zero Dollar Domains](https://arynjennen1989-stack.github.io/) - Catalog of still-free domain and subdomain programs (eu.org, is-a.dev, DuckDNS, and others) plus a live RDAP hunter
-  * [zonu.org](https://nic.zonu.org) - Free subdomains on zonu.org, lo.mk, 0484848.xyz, and 4242000.xyz with DNS, DDNS, REST API, DNSSEC, and auto TLS (no phone/KYC)
+  * [zonu.org](https://nic.zonu.org) - Up to 3 free subdomains on zonu.org, lo.mk, 0484848.xyz, and 4242000.xyz (12-month renewal) with DNS, DDNS, REST API, DNSSEC, auto TLS, and a built-in site builder (no phone/KYC)
 
 ### Random Address Generators
 ---
